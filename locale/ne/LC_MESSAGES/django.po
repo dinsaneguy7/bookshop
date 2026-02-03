@@ -1,0 +1,531 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-30 08:43+0545\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\accounts\templates\accounts\login.html:3
+#: .\accounts\templates\accounts\login.html:8
+#: .\accounts\templates\accounts\login.html:13
+msgid "Login"
+msgstr "लगइन"
+
+#: .\accounts\templates\accounts\profile.html:3
+#: .\accounts\templates\accounts\profile.html:8
+msgid "Profile"
+msgstr "प्रोफाइल"
+
+#: .\accounts\templates\accounts\profile.html:10
+msgid "Username"
+msgstr "प्रयोगकर्ताको नाम"
+
+#: .\accounts\templates\accounts\profile.html:11
+msgid "Email"
+msgstr "इमेल"
+
+#: .\accounts\templates\accounts\register.html:3
+#: .\accounts\templates\accounts\register.html:8
+#: .\accounts\templates\accounts\register.html:13
+msgid "Register"
+msgstr "दर्ता गर्नुहोस्"
+
+#: .\bookstore_project\settings.py:123
+msgid "English"
+msgstr "अंग्रेजी"
+
+#: .\bookstore_project\settings.py:124
+msgid "Nepali"
+msgstr "नेपाली"
+
+#: .\bookstore_project\settings.py:125
+msgid "Hindi"
+msgstr "हिन्दी"
+
+#: .\bookstore_project\settings.py:126
+msgid "Spanish"
+msgstr "स्पेनिश"
+
+#: .\bookstore_project\settings.py:127
+msgid "French"
+msgstr "फ्रान्सेली"
+
+#: .\bookstore_project\settings.py:128
+msgid "German"
+msgstr "जर्मन"
+
+#: .\bookstore_project\settings.py:129
+msgid "Simplified Chinese"
+msgstr "सरलीकृत चिनियाँ"
+
+#: .\bookstore_project\settings.py:130
+msgid "Arabic"
+msgstr "अरबी"
+
+#: .\bookstore_project\settings.py:131
+msgid "Russian"
+msgstr "रूसी"
+
+#: .\bookstore_project\settings.py:132
+msgid "Japanese"
+msgstr "जापानी"
+
+#: .\cart\templates\cart\cart_detail.html:3
+msgid "Your Cart"
+msgstr "तपाईंको कार्ट"
+
+#: .\cart\templates\cart\cart_detail.html:5
+msgid "Your Shopping Cart"
+msgstr "तपाईंको किनमेल कार्ट"
+
+#: .\cart\templates\cart\cart_detail.html:11
+#: .\dashboard\templates\dashboard\order_detail.html:38
+msgid "Book"
+msgstr "किताब"
+
+#: .\cart\templates\cart\cart_detail.html:12
+#: .\dashboard\templates\dashboard\books.html:26
+msgid "Price"
+msgstr "मूल्य"
+
+#: .\cart\templates\cart\cart_detail.html:13
+#: .\dashboard\templates\dashboard\carts.html:31
+msgid "Quantity"
+msgstr "मात्रा"
+
+#: .\cart\templates\cart\cart_detail.html:14
+#: .\cart\templates\cart\cart_detail.html:50
+#: .\orders\templates\orders\checkout.html:21
+msgid "Total"
+msgstr "जम्मा"
+
+#: .\cart\templates\cart\cart_detail.html:15
+#: .\dashboard\templates\dashboard\books.html:28
+#: .\dashboard\templates\dashboard\orders.html:24
+msgid "Actions"
+msgstr "कार्यहरू"
+
+#: .\cart\templates\cart\cart_detail.html:43
+#: .\dashboard\templates\dashboard\carts.html:46
+msgid "Remove"
+msgstr "हटाउनुहोस्"
+
+#: .\cart\templates\cart\cart_detail.html:58
+msgid "Proceed to Checkout"
+msgstr "चेकआउटमा जानुहोस्"
+
+#: .\cart\templates\cart\cart_detail.html:62
+msgid "Your cart is empty."
+msgstr "तपाईंको कार्ट खाली छ।"
+
+#: .\cart\templates\cart\cart_detail.html:62
+msgid "Browse books"
+msgstr "किताबहरू ब्राउज गर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\book_form.html:8
+#: .\dashboard\templates\dashboard\books.html:8
+#: .\dashboard\templates\dashboard\carts.html:8
+#: .\dashboard\templates\dashboard\home.html:8
+#: .\dashboard\templates\dashboard\order_detail.html:8
+#: .\dashboard\templates\dashboard\orders.html:8
+msgid "Dashboard Home"
+msgstr "ड्यासबोर्ड होम"
+
+#: .\dashboard\templates\dashboard\book_form.html:9
+#: .\dashboard\templates\dashboard\books.html:3
+#: .\dashboard\templates\dashboard\books.html:9
+#: .\dashboard\templates\dashboard\carts.html:9
+#: .\dashboard\templates\dashboard\home.html:9
+#: .\dashboard\templates\dashboard\order_detail.html:9
+#: .\dashboard\templates\dashboard\orders.html:9
+msgid "Manage Books"
+msgstr "किताबहरू व्यवस्थापन गर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\book_form.html:10
+#: .\dashboard\templates\dashboard\books.html:10
+#: .\dashboard\templates\dashboard\carts.html:10
+#: .\dashboard\templates\dashboard\home.html:10
+#: .\dashboard\templates\dashboard\order_detail.html:10
+#: .\dashboard\templates\dashboard\orders.html:3
+#: .\dashboard\templates\dashboard\orders.html:10 .\templates\base.html:32
+msgid "Manage Orders"
+msgstr "अर्डरहरू व्यवस्थापन गर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\book_form.html:11
+#: .\dashboard\templates\dashboard\books.html:11
+#: .\dashboard\templates\dashboard\carts.html:11
+#: .\dashboard\templates\dashboard\home.html:11
+#: .\dashboard\templates\dashboard\order_detail.html:11
+#: .\dashboard\templates\dashboard\orders.html:11
+msgid "View Active Carts"
+msgstr "सक्रिय कार्टहरू हेर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\book_form.html:21
+#, fuzzy
+#| msgid "Manage Books"
+msgid "Save Book"
+msgstr "किताबहरू व्यवस्थापन गर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\book_form.html:22
+#, fuzzy
+#| msgid "Cancelled"
+msgid "Cancel"
+msgstr "रद्द गरियो"
+
+#: .\dashboard\templates\dashboard\books.html:16
+msgid "Books Inventory"
+msgstr "किताब सूची"
+
+#: .\dashboard\templates\dashboard\books.html:17
+#: .\products\templates\products\product_list.html:8
+msgid "Add New Book"
+msgstr "नयाँ किताब थप्नुहोस्"
+
+#: .\dashboard\templates\dashboard\books.html:23
+msgid "Image"
+msgstr "तस्विर"
+
+#: .\dashboard\templates\dashboard\books.html:24
+msgid "Title"
+msgstr "शीर्षक"
+
+#: .\dashboard\templates\dashboard\books.html:25
+msgid "Author"
+msgstr "लेखक"
+
+#: .\dashboard\templates\dashboard\books.html:27
+msgid "Stock"
+msgstr "स्टक"
+
+#: .\dashboard\templates\dashboard\books.html:38
+msgid "No Image"
+msgstr "तस्विर छैन"
+
+#: .\dashboard\templates\dashboard\books.html:46
+#: .\products\templates\products\product_list.html:35
+msgid "Edit"
+msgstr "सम्पादन गर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\books.html:47
+#: .\products\templates\products\product_list.html:36
+msgid "Are you sure?"
+msgstr "के तपाईं निश्चित हुनुहुन्छ?"
+
+#: .\dashboard\templates\dashboard\books.html:47
+#: .\products\templates\products\product_list.html:36
+msgid "Delete"
+msgstr "हटाउनुहोस्"
+
+#: .\dashboard\templates\dashboard\carts.html:3
+msgid "Active User Carts"
+msgstr "सक्रिय प्रयोगकर्ता कार्टहरू"
+
+#: .\dashboard\templates\dashboard\carts.html:15
+msgid "Active Shopping Carts"
+msgstr "सक्रिय किनमेल कार्टहरू"
+
+#: .\dashboard\templates\dashboard\carts.html:16
+msgid "Below are users who have items in their cart but have not checked out yet."
+msgstr "तल ती प्रयोगकर्ताहरू छन् जसले आफ्नो कार्टमा सामानहरू राखेका छन् तर अझै चेकआउट गरेका छैनन्।"
+
+#: .\dashboard\templates\dashboard\carts.html:22
+#: .\dashboard\templates\dashboard\orders.html:21
+msgid "User"
+msgstr "प्रयोगकर्ता"
+
+#: .\dashboard\templates\dashboard\carts.html:23
+msgid "Total Value"
+msgstr "जम्मा मूल्य"
+
+#: .\dashboard\templates\dashboard\carts.html:29
+msgid "Book Title"
+msgstr "किताबको शीर्षक"
+
+#: .\dashboard\templates\dashboard\carts.html:30
+msgid "Added Date"
+msgstr "थपिएको मिति"
+
+#: .\dashboard\templates\dashboard\carts.html:32
+msgid "Price Each"
+msgstr "प्रति मूल्य"
+
+#: .\dashboard\templates\dashboard\carts.html:33
+msgid "Subtotal"
+msgstr "उपकुल"
+
+#: .\dashboard\templates\dashboard\carts.html:34
+#: .\orders\templates\orders\order_history.html:14
+msgid "Action"
+msgstr "कार्य"
+
+#: .\dashboard\templates\dashboard\carts.html:46
+msgid "Remove this item from user cart?"
+msgstr "यो सामानलाई प्रयोगकर्ताको कार्टबाट हटाउने?"
+
+#: .\dashboard\templates\dashboard\carts.html:56
+msgid "No active carts found."
+msgstr "कुनै सक्रिय कार्टहरू फेला परेनन्।"
+
+#: .\dashboard\templates\dashboard\home.html:3
+msgid "Admin Dashboard"
+msgstr "प्रशासक ड्यासबोर्ड"
+
+#: .\dashboard\templates\dashboard\home.html:15
+msgid "Dashboard Overview"
+msgstr "ड्यासबोर्ड विहंगम दृश्य"
+
+#: .\dashboard\templates\dashboard\home.html:20
+#: .\products\templates\products\product_list.html:3 .\templates\base.html:24
+msgid "Books"
+msgstr "किताबहरू"
+
+#: .\dashboard\templates\dashboard\home.html:28
+msgid "Orders"
+msgstr "अर्डरहरू"
+
+#: .\dashboard\templates\dashboard\home.html:36
+#: .\dashboard\templates\dashboard\order_detail.html:24
+#: .\dashboard\templates\dashboard\orders.html:35
+#: .\orders\templates\orders\order_detail.html:26
+#: .\orders\templates\orders\order_history.html:24
+msgid "Pending"
+msgstr "पेन्डिङ"
+
+#: .\dashboard\templates\dashboard\home.html:44
+msgid "Active Carts"
+msgstr "सक्रिय कार्टहरू"
+
+#: .\dashboard\templates\dashboard\order_detail.html:3
+msgid "Manage Order"
+msgstr "अर्डर व्यवस्थापन गर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\order_detail.html:16
+#: .\orders\templates\orders\order_detail.html:3
+msgid "Order Details"
+msgstr "अर्डर विवरण"
+
+#: .\dashboard\templates\dashboard\order_detail.html:17
+msgid "Immediately remove this order?"
+msgstr "यो अर्डरलाई तुरुन्त हटाउने?"
+
+#: .\dashboard\templates\dashboard\order_detail.html:17
+msgid "Remove Order"
+msgstr "अर्डर हटाउनुहोस्"
+
+#: .\dashboard\templates\dashboard\order_detail.html:21
+msgid "Customer"
+msgstr "ग्राहक"
+
+#: .\dashboard\templates\dashboard\order_detail.html:22
+#: .\dashboard\templates\dashboard\orders.html:23
+#: .\orders\templates\orders\order_detail.html:23
+#: .\orders\templates\orders\order_history.html:13
+msgid "Status"
+msgstr "स्थिति"
+
+#: .\dashboard\templates\dashboard\order_detail.html:26
+#: .\dashboard\templates\dashboard\orders.html:37
+#: .\orders\templates\orders\order_detail.html:28
+#: .\orders\templates\orders\order_history.html:26
+msgid "Approved"
+msgstr "स्वीकृत"
+
+#: .\dashboard\templates\dashboard\order_detail.html:28
+#: .\dashboard\templates\dashboard\orders.html:39
+#: .\orders\templates\orders\order_detail.html:30
+#: .\orders\templates\orders\order_history.html:28
+msgid "Completed"
+msgstr "पूरा भयो"
+
+#: .\dashboard\templates\dashboard\order_detail.html:30
+#: .\dashboard\templates\dashboard\orders.html:41
+#: .\orders\templates\orders\order_detail.html:32
+#: .\orders\templates\orders\order_history.html:30
+msgid "Cancelled"
+msgstr "रद्द गरियो"
+
+#: .\dashboard\templates\dashboard\order_detail.html:39
+msgid "Requested Qty"
+msgstr "मागिएको संख्या"
+
+#: .\dashboard\templates\dashboard\order_detail.html:40
+msgid "Current Stock"
+msgstr "हालको स्टक"
+
+#: .\dashboard\templates\dashboard\order_detail.html:41
+msgid "Price at Sale"
+msgstr "बिक्रीको समयको मूल्य"
+
+#: .\dashboard\templates\dashboard\order_detail.html:58
+msgid "Approve Order"
+msgstr "अर्डर स्वीकृत गर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\order_detail.html:59
+msgid "Reject Order"
+msgstr "अर्डर अस्वीकृत गर्नुहोस्"
+
+#: .\dashboard\templates\dashboard\order_detail.html:61
+msgid "Mark as Completed"
+msgstr "पूरा भएको रूपमा चिन्ह लगाउनुहोस्"
+
+#: .\dashboard\templates\dashboard\order_detail.html:63
+msgid "No Actions Available"
+msgstr "कुनै कार्यहरू उपलब्ध छैनन्"
+
+#: .\dashboard\templates\dashboard\orders.html:15
+msgid "Customer Orders"
+msgstr "ग्राहकको अर्डरहरू"
+
+#: .\dashboard\templates\dashboard\orders.html:20
+#: .\orders\templates\orders\order_history.html:11
+msgid "Order #"
+msgstr "अर्डर #"
+
+#: .\dashboard\templates\dashboard\orders.html:22
+#: .\orders\templates\orders\order_history.html:12
+msgid "Date"
+msgstr "मिति"
+
+#: .\dashboard\templates\dashboard\orders.html:45
+msgid "View & Manage"
+msgstr "हेर्नुहोस् र व्यवस्थापन गर्नुहोस्"
+
+#: .\dashboard\views.py:39
+msgid "Book added successfully."
+msgstr "किताब सफलतापूर्वक थपियो।"
+
+#: .\dashboard\views.py:43
+msgid "Add Book"
+msgstr "किताब थप्नुहोस्"
+
+#: .\dashboard\views.py:52
+msgid "Book updated successfully."
+msgstr "किताब सफलतापूर्वक अद्यावधिक भयो।"
+
+#: .\dashboard\views.py:56
+msgid "Edit Book"
+msgstr "किताब सम्पादन गर्नुहोस्"
+
+#: .\dashboard\views.py:62
+msgid "Book deleted successfully."
+msgstr "किताब सफलतापूर्वक हटाइयो।"
+
+#: .\dashboard\views.py:81
+#, python-format
+msgid "Order #%(order_id)s has been removed."
+msgstr "अर्डर #%(order_id)s हटाइएको छ।"
+
+#: .\dashboard\views.py:89
+msgid "Cannot modify a completed order."
+msgstr "पूरा भइसकेको अर्डर परिमार्जन गर्न सकिँदैन।"
+
+#: .\dashboard\views.py:96
+#, python-format
+msgid "Insufficient stock for %(title)s."
+msgstr "%(title)s को लागि अपर्याप्त स्टक।"
+
+#: .\orders\templates\orders\checkout.html:3
+msgid "Checkout"
+msgstr "चेकआउट"
+
+#: .\orders\templates\orders\checkout.html:5
+msgid "Order Confirmation"
+msgstr "अर्डर पुष्टि"
+
+#: .\orders\templates\orders\checkout.html:9
+msgid "Order Summary"
+msgstr "अर्डर सारांश"
+
+#: .\orders\templates\orders\checkout.html:29
+msgid ""
+"By clicking \"Place Order\", your order will be sent to the admin for "
+"approval."
+msgstr ""
+"\"अर्डर राख्नुहोस्\" मा क्लिक गरेर, तपाईंको अर्डर स्वीकृतिको लागि प्रशासकलाई पठाइनेछ।"
+
+#: .\orders\templates\orders\checkout.html:32
+msgid "Place Order"
+msgstr "अर्डर राख्नुहोस्"
+
+#: .\orders\templates\orders\checkout.html:34
+msgid "Back to Cart"
+msgstr "कार्टमा फर्कनुहोस्"
+
+#: .\orders\templates\orders\order_detail.html:8
+msgid "Items in Order"
+msgstr "अर्डरमा भएका सामग्रीहरू"
+
+#: .\orders\templates\orders\order_detail.html:15
+msgid "each"
+msgstr "प्रति"
+
+#: .\orders\templates\orders\order_detail.html:37
+msgid "Back to My Orders"
+msgstr "मेरो अर्डरहरूमा फर्कनुहोस्"
+
+#: .\orders\templates\orders\order_history.html:3 .\templates\base.html:39
+#, fuzzy
+#| msgid "Manage Orders"
+msgid "My Orders"
+msgstr "अर्डरहरू व्यवस्थापन गर्नुहोस्"
+
+#: .\orders\templates\orders\order_history.html:5
+msgid "My Order History"
+msgstr "मेरो अर्डर इतिहास"
+
+#: .\orders\templates\orders\order_history.html:34
+msgid "Details"
+msgstr "विवरण"
+
+#: .\orders\templates\orders\order_history.html:42
+msgid "You haven't placed any orders yet."
+msgstr "तपाईंले अहिलेसम्म कुनै अर्डर गर्नुभएको छैन।"
+
+#: .\products\templates\products\product_list.html:6
+msgid "All Books"
+msgstr "सबै किताबहरू"
+
+#: .\products\templates\products\product_list.html:20
+msgid "By"
+msgstr "द्वारा"
+
+#: .\products\templates\products\product_list.html:24
+msgid "In Stock"
+msgstr "स्टकमा छ"
+
+#: .\products\templates\products\product_list.html:26
+msgid "Out of Stock"
+msgstr "स्टक सकियो"
+
+#: .\products\templates\products\product_list.html:31
+msgid "View Details"
+msgstr "विवरण हेर्नुहोस्"
+
+#: .\products\templates\products\product_list.html:41
+msgid "Add to Cart"
+msgstr "कार्टमा थप्नुहोस्"
+
+#: .\products\templates\products\product_list.html:49
+msgid "No books available."
+msgstr "कुनै किताबहरू उपलब्ध छैनन्।"
+
+#: .\templates\base.html:29
+msgid "Manage Carts"
+msgstr "कार्टहरू व्यवस्थापन गर्नुहोस्"
+
+#: .\templates\base.html:36
+msgid "Cart"
+msgstr "कार्ट"

@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{% translate "Manage Order" %} #{{ order.id }}{% endblock %}
+{% block content %}
+<div class="row">
+    <div class="col-md-3">
+        <div class="list-group">
+            <a href="{% url 'dashboard_home' %}" class="list-group-item list-group-item-action">{% translate "Dashboard Home" %}</a>
+            <a href="{% url 'dashboard_books' %}" class="list-group-item list-group-item-action">{% translate "Manage Books" %}</a>
+            <a href="{% url 'dashboard_orders' %}" class="list-group-item list-group-item-action active">{% translate "Manage Orders" %}</a>
+            <a href="{% url 'dashboard_carts' %}" class="list-group-item list-group-item-action">{% translate "View Active Carts" %}</a>
+        </div>
+    </div>
+    <div class="col-md-9">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2>{% translate "Order Details" %} #{{ order.id }}</h2>
+            <a href="{% url 'order_delete' order.id %}" class="btn btn-danger" onclick="return confirm('{% translate "Immediately remove this order?" %}')">{% translate "Remove Order" %}</a>
+        </div>
+        <div class="card mb-4">
+            <div class="card-header d-flex justify-content-between">
+                <span>{% translate "Customer" %}: <strong>{{ order.user.username }}</strong></span>
+                <span>{% translate "Status" %}: 
+                    {% if order.status == 'Pending' %}
+                        <span class="badge bg-warning text-dark">{% translate "Pending" %}</span>
+                    {% elif order.status == 'Approved' %}
+                        <span class="badge bg-info text-dark">{% translate "Approved" %}</span>
+                    {% elif order.status == 'Completed' %}
+                        <span class="badge bg-success">{% translate "Completed" %}</span>
+                    {% else %}
+                        <span class="badge bg-danger">{% translate "Cancelled" %}</span>
+                    {% endif %}
+                </span>
+            </div>
+            <div class="card-body">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>{% translate "Book" %}</th>
+                            <th>{% translate "Requested Qty" %}</th>
+                            <th>{% translate "Current Stock" %}</th>
+                            <th>{% translate "Price at Sale" %}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in order.items.all %}
+                        <tr>
+                            <td>{{ item.book.title }}</td>
+                            <td>{{ item.quantity }}</td>
+                            <td>{{ item.book.stock }}</td>
+                            <td>Rs. {{ item.price_at_purchase }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            <div class="card-footer">
+                {% if order.status == 'Pending' %}
+                    <a href="{% url 'order_action' order.id 'approve' %}" class="btn btn-success">{% translate "Approve Order" %}</a>
+                    <a href="{% url 'order_action' order.id 'reject' %}" class="btn btn-danger">{% translate "Reject Order" %}</a>
+                {% elif order.status == 'Approved' %}
+                    <a href="{% url 'order_action' order.id 'complete' %}" class="btn btn-primary">{% translate "Mark as Completed" %}</a>
+                {% else %}
+                    <button class="btn btn-secondary" disabled>{% translate "No Actions Available" %}</button>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

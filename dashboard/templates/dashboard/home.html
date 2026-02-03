@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{% translate "Admin Dashboard" %}{% endblock %}
+{% block content %}
+<div class="row">
+    <div class="col-md-3">
+        <div class="list-group">
+            <a href="{% url 'dashboard_home' %}" class="list-group-item list-group-item-action active">{% translate "Dashboard Home" %}</a>
+            <a href="{% url 'dashboard_books' %}" class="list-group-item list-group-item-action">{% translate "Manage Books" %}</a>
+            <a href="{% url 'dashboard_orders' %}" class="list-group-item list-group-item-action">{% translate "Manage Orders" %}</a>
+            <a href="{% url 'dashboard_carts' %}" class="list-group-item list-group-item-action">{% translate "View Active Carts" %}</a>
+        </div>
+    </div>
+    <div class="col-md-9">
+        <h2>{% translate "Dashboard Overview" %}</h2>
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <div class="card bg-primary text-white mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">{% translate "Books" %}</h5>
+                        <p class="card-text display-4">{{ total_books }}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card bg-success text-white mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">{% translate "Orders" %}</h5>
+                        <p class="card-text display-4">{{ total_orders }}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card bg-warning text-dark mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">{% translate "Pending" %}</h5>
+                        <p class="card-text display-4">{{ pending_orders }}</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card bg-info text-white mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">{% translate "Active Carts" %}</h5>
+                        <p class="card-text display-4">{{ total_carts }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

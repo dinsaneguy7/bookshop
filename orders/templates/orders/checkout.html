@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{% translate "Checkout" %}{% endblock %}
+{% block content %}
+<h1 class="mb-4">{% translate "Order Confirmation" %}</h1>
+<div class="row">
+    <div class="col-md-8">
+        <div class="card mb-4">
+            <div class="card-header">{% translate "Order Summary" %}</div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    {% for item in cart_items %}
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        {{ item.book.title }} x {{ item.quantity }}
+                        <span>Rs. {{ item.total_price }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+                <strong>{% translate "Total" %}</strong>
+                <strong>Rs. {{ total }}</strong>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <p class="text-muted">{% translate 'By clicking "Place Order", your order will be sent to the admin for approval.' %}</p>
+                <form method="post">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-primary w-100 btn-lg">{% translate "Place Order" %}</button>
+                </form>
+                <a href="{% url 'cart_detail' %}" class="btn btn-outline-secondary w-100 mt-2">{% translate "Back to Cart" %}</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

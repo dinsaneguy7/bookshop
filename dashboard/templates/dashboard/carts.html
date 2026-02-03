@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{% translate "Active User Carts" %}{% endblock %}
+{% block content %}
+<div class="row">
+    <div class="col-md-3">
+        <div class="list-group">
+            <a href="{% url 'dashboard_home' %}" class="list-group-item list-group-item-action">{% translate "Dashboard Home" %}</a>
+            <a href="{% url 'dashboard_books' %}" class="list-group-item list-group-item-action">{% translate "Manage Books" %}</a>
+            <a href="{% url 'dashboard_orders' %}" class="list-group-item list-group-item-action">{% translate "Manage Orders" %}</a>
+            <a href="{% url 'dashboard_carts' %}" class="list-group-item list-group-item-action active">{% translate "View Active Carts" %}</a>
+        </div>
+    </div>
+    <div class="col-md-9">
+        <h2>{% translate "Active Shopping Carts" %}</h2>
+        <p class="text-muted">{% translate "Below are users who have items in their cart but have not checked out yet." %}</p>
+        
+        {% if carts %}
+            {% for entry in carts %}
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header bg-light d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">{% translate "User" %}: {{ entry.user.username }}</h5>
+                    <span class="badge bg-secondary">{% translate "Total Value" %}: Rs. {{ entry.total }}</span>
+                </div>
+                <div class="card-body">
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th>{% translate "Book Title" %}</th>
+                                <th>{% translate "Added Date" %}</th>
+                                <th>{% translate "Quantity" %}</th>
+                                <th>{% translate "Price Each" %}</th>
+                                <th>{% translate "Subtotal" %}</th>
+                                <th>{% translate "Action" %}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for item in entry.items %}
+                            <tr>
+                                <td>{{ item.book.title }}</td>
+                                <td>{{ item.date_added|date:"M d, Y H:i" }}</td>
+                                <td>{{ item.quantity }}</td>
+                                <td>Rs. {{ item.book.price }}</td>
+                                <td>Rs. {{ item.total_price }}</td>
+                                <td>
+                                    <a href="{% url 'admin_remove_cart_item' item.id %}" class="btn btn-sm btn-outline-danger" onclick="return confirm('{% translate "Remove this item from user cart?" %}')">{% translate "Remove" %}</a>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            {% endfor %}
+        {% else %}
+            <div class="alert alert-info">{% translate "No active carts found." %}</div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

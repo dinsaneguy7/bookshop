@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{% translate "Manage Books" %}{% endblock %}
+{% block content %}
+<div class="row">
+    <div class="col-md-3">
+        <div class="list-group">
+            <a href="{% url 'dashboard_home' %}" class="list-group-item list-group-item-action">{% translate "Dashboard Home" %}</a>
+            <a href="{% url 'dashboard_books' %}" class="list-group-item list-group-item-action active">{% translate "Manage Books" %}</a>
+            <a href="{% url 'dashboard_orders' %}" class="list-group-item list-group-item-action">{% translate "Manage Orders" %}</a>
+            <a href="{% url 'dashboard_carts' %}" class="list-group-item list-group-item-action">{% translate "View Active Carts" %}</a>
+        </div>
+    </div>
+    <div class="col-md-9">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2>{% translate "Books Inventory" %}</h2>
+            <a href="{% url 'book_add' %}" class="btn btn-primary">{% translate "Add New Book" %}</a>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>{% translate "Image" %}</th>
+                        <th>{% translate "Title" %}</th>
+                        <th>{% translate "Author" %}</th>
+                        <th>{% translate "Price" %}</th>
+                        <th>{% translate "Stock" %}</th>
+                        <th>{% translate "Actions" %}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for book in books %}
+                    <tr>
+                        <td>
+                            {% if book.image %}
+                                <img src="{{ book.image.url }}" alt="{{ book.title }}" style="width: 50px; height: 75px; object-fit: cover;">
+                            {% else %}
+                                <span class="text-muted">{% translate "No Image" %}</span>
+                            {% endif %}
+                        </td>
+                        <td>{{ book.title }}</td>
+                        <td>{{ book.author }}</td>
+                        <td>Rs. {{ book.price }}</td>
+                        <td>{{ book.stock }}</td>
+                        <td>
+                            <a href="{% url 'book_edit' book.pk %}" class="btn btn-sm btn-info">{% translate "Edit" %}</a>
+                            <a href="{% url 'book_delete' book.pk %}" class="btn btn-sm btn-danger" onclick="return confirm('{% translate "Are you sure?" %}')">{% translate "Delete" %}</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{% translate "Order Details" %} #{{ order.id }}{% endblock %}
+{% block content %}
+<div class="row">
+    <div class="col-md-8">
+        <div class="card mb-4">
+            <div class="card-header">{% translate "Items in Order" %} #{{ order.id }}</div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    {% for item in order.items.all %}
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6>{{ item.book.title }}</h6>
+                            <small class="text-muted">Rs. {{ item.price_at_purchase }} {% translate "each" %}</small>
+                        </div>
+                        <span>{{ item.quantity }} x Rs. {{ item.price_at_purchase }}</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+                <strong>{% translate "Status" %}</strong>
+                <span>
+                    {% if order.status == 'Pending' %}
+                        <span class="badge bg-warning text-dark">{% translate "Pending" %}</span>
+                    {% elif order.status == 'Approved' %}
+                        <span class="badge bg-info text-dark">{% translate "Approved" %}</span>
+                    {% elif order.status == 'Completed' %}
+                        <span class="badge bg-success">{% translate "Completed" %}</span>
+                    {% else %}
+                        <span class="badge bg-danger">{% translate "Cancelled" %}</span>
+                    {% endif %}
+                </span>
+            </div>
+        </div>
+        <a href="{% url 'order_history' %}" class="btn btn-outline-secondary">{% translate "Back to My Orders" %}</a>
+    </div>
+</div>
+{% endblock %}

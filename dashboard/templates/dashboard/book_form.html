@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load i18n %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<div class="row">
+    <div class="col-md-3">
+        <div class="list-group">
+            <a href="{% url 'dashboard_home' %}" class="list-group-item list-group-item-action">{% translate "Dashboard Home" %}</a>
+            <a href="{% url 'dashboard_books' %}" class="list-group-item list-group-item-action active">{% translate "Manage Books" %}</a>
+            <a href="{% url 'dashboard_orders' %}" class="list-group-item list-group-item-action">{% translate "Manage Orders" %}</a>
+            <a href="{% url 'dashboard_carts' %}" class="list-group-item list-group-item-action">{% translate "View Active Carts" %}</a>
+        </div>
+    </div>
+    <div class="col-md-9">
+        <h2>{{ title }}</h2>
+        <div class="card p-4 shadow-sm">
+            <form method="post" enctype="multipart/form-data">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-success">{% translate "Save Book" %}</button>
+                    <a href="{% url 'dashboard_books' %}" class="btn btn-outline-secondary">{% translate "Cancel" %}</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
